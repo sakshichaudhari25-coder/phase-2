@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+    background: linear-gradient(135deg, #9682ac, #4769a5);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width:350px;
+    text-align: center;
+    transition: 0.03s;
+    overflow: hidden;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+textarea {
+  width: 100%;        
+  max-width: 100%;   
+  resize: vertical;  
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+
+input, textarea {
+       width:100%;
+       padding:10px;
+       margin: 8px 0;
+       border: 1px solid #ccc;
+       border-radius: 8px;
+       
+}
+
+button, .back-button {
+     background: #2575fc;
+     color:white;
+     border:none;
+     padding: 10px 20px;
+     border-radius: 20px;
+     cursor: pointer;
+     transition: 0.3s;
+     text-decoration: none;
+     padding: 10px;
+     box-sizing: border-box;
+}
+
+button:hover, .back-button:hover {
+        background: #6a11cb;
+}
+
+.rating label {
+    font-size: 25px;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating input:checked ~ label {
+    color:gold;
+}
+
+.button-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+
+@media (max-width: 768px) {
+  .form-container {
+    width: 90%;
+  }
+}
+
+
+ a {
+    color: white;
+ }

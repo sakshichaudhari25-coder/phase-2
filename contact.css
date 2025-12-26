@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #b3e5ff 0%, #7cc9ff 100%);
+    min-height: 100vh;
+    color: #003b5c;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    letter-spacing: 2px;
+    background: linear-gradient(45deg, #003b5c, #006c99);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #003b5c;
+    text-decoration: none;
+    padding: 0.7rem 1.5rem;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    border: 1px solid rgba(0, 59, 92, 0.3);
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.7);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+main {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+main h2 {
+    font-size: 2rem;
+    margin: 2rem 0 1.5rem;
+    color: #003b5c;
+    border-left: 5px solid #4dc3ff;
+    padding-left: 1rem;
+}
+
+address {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+address ul {
+    list-style: none;
+}
+
+address > ul > li {
+    margin: 1.2rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+address > ul > li:hover {
+    background: rgba(255, 255, 255, 0.7);
+    transform: translateX(10px);
+}
+
+address h3 {
+    color: #006c99;
+    font-size: 1.5rem;
+}
+
+address a {
+    color: #005b82;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+
+
+footer {
+    text-align: center;
+    background-color: #003b5c;
+    color:white;
+    border-radius: 20px;
+    margin: 20px;
+}
